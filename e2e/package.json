@@ -6,8 +6,8 @@
     "test": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "^1.56.0",
-    "@types/node": "^22.19.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.20.7",
     "yjs": "^13.6.33"
   }
 }
