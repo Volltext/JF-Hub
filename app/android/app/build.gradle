@@ -66,7 +66,7 @@ dependencies {
     implementation 'androidx.ink:ink-geometry:1.0.0'
     implementation 'androidx.ink:ink-rendering:1.0.0'
     implementation 'androidx.ink:ink-strokes:1.0.0'
-    implementation 'androidx.input:input-motionprediction:1.0.0'
+    implementation 'androidx.input:input-motionprediction:1.0.1'
     implementation 'com.google.mlkit:digital-ink-recognition:19.0.0'
     testImplementation "junit:junit:$junitVersion"
     androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
